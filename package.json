@@ -23,7 +23,7 @@
     "@actions/tool-cache": "^2.0.1",
     "got": "^11.8.6",
     "jest-playback": "^3.0.0",
-    "make-dir": "^3.1.0",
+    "make-dir": "^5.1.0",
     "mkdirp-promise": "^5.0.1",
     "node-fetch": "^3.3.2",
     "runtypes": "^6.7.0",
