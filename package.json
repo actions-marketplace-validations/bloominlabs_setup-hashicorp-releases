@@ -27,12 +27,12 @@
     "mkdirp-promise": "^5.0.1",
     "node-fetch": "^3.3.2",
     "runtypes": "^6.7.0",
-    "semver": "^7.6.3"
+    "semver": "^7.7.3"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
     "@types/node": "^18.19.69",
-    "@types/semver": "^7.5.8",
+    "@types/semver": "^7.7.1",
     "@typescript-eslint/eslint-plugin": "^5.62.0",
     "@typescript-eslint/parser": "^5.62.0",
     "@vercel/ncc": "^0.36.1",
